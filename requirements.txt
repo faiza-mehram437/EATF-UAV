@@ -1,0 +1,12 @@
+torch>=2.2          # CPU build: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torchvision>=0.17
+adversarial-robustness-toolbox==1.20.1
+shap==0.54.1
+scikit-learn>=1.4
+scipy>=1.11
+numpy>=1.26
+pandas>=2.1
+tabulate>=0.9
+matplotlib>=3.8
+pillow>=10
+psutil>=5.9

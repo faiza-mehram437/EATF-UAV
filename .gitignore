@@ -1,0 +1,9 @@
+# data, weights and results are not part of the repository
+outputs*/
+*.npy
+*.npz
+*.pth
+*.pt
+VisDrone*/
+uavdt*/
+__pycache__/
